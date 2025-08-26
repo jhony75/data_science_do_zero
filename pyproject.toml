@@ -1,13 +1,14 @@
 [tool.poetry]
-name = "data-science-do-zero"
+name = "data_science_do_zero"
 version = "0.1.0"
 description = ""
 authors = ["Jônatas Lima de Medeiros <jonatas.lima.medeiros@live.com>"]
 readme = "README.md"
-packages = [{include = "data_science_do_zero", from = "src"}]
+packages = [{ include = "data_science_do_zero", from = "src" }]
 
 [tool.poetry.dependencies]
 python = "^3.12"
+matplotlib = "^3.10.5"
 
 
 [tool.poetry.group.dev.dependencies]
